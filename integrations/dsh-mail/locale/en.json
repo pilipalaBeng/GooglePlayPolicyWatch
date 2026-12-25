@@ -1,0 +1,1 @@
+{"meta":{"title":"Background email","description":"Ask the assistant in a Full access session to email one recipient a subject and plain-text message. The send_email tool uses the locally configured sender without a browser. SMTP acceptance is not proof of delivery. Disabling this tool does not stop the policy watcher."}}

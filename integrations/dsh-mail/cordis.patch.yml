@@ -1,0 +1,4 @@
+- insert:
+    - id: gpw-mail-action
+      name: '@local/gpw-mail-action'
+      config: {}

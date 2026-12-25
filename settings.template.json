@@ -1,0 +1,11 @@
+{
+  "model_url": "",
+  "model_id": "",
+  "smtp_host": "",
+  "smtp_port": 587,
+  "smtp_mode": "starttls",
+  "smtp_user": "",
+  "mail_from": "",
+  "mail_to": "",
+  "popup_enabled": true
+}

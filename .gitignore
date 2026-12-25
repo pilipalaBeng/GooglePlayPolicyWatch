@@ -1,0 +1,22 @@
+# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local credentials, scheduler state and captured history
+.env
+.env.*
+settings*.json
+!settings.template.json
+settings.json.*
+*.sqlite3
+*.sqlite3-*
+*.log
+*.pem
+*.key
+*.pfx
+*.p12
+*.bak
+.superpowers/
+run.lock
